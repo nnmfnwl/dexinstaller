@@ -205,6 +205,7 @@ cd ~/dexsetup/dexbot/git.src/ && ls -la | grep strategy | grep .py
 ##### Automatization scripts examples
   * Full automatic installation - [>>>](doc/full.automatic.installation.md)
   * Session Privacy Messenger setup/add/update - [>>>](doc/session.app.example.md)
+  * Simplex Privacy Messenger setup/add/update - [>>>](doc/simplex.app.example.md)
   * Blocknet(BLOCK) faucet takerbot setup/add/update - [>>>](doc/blocknet.faucet.takerbot.md)
   * Specific wallet setup/update/reinstall - [>>>](doc/wallet.setup.md)
 ##### Video tutorials
